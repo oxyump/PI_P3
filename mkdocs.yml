@@ -1,0 +1,79 @@
+site_name: Guia de Git i GitHub
+site_description: Guia pràctica per a aprendre a controlar versions amb Git i publicar projectes amb GitHub i GitHub Pages.
+site_author: Daniel Khachatryan
+site_url: https://oxyump.github.io/PI_P3/
+repo_url: https://github.com/oxyump/PI_P3
+repo_name: oxyump/PI_P3
+copyright: Copyright &copy; 2026 Daniel Khachatryan · Projecte Intermodular (DAW)
+dev_addr: localhost:4000
+
+theme:
+  name: material
+  language: ca
+  logo: img/logo.svg
+  favicon: img/logo.svg
+  icon:
+    repo: fontawesome/brands/github
+  palette:
+    - scheme: default
+      primary: deep orange
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Canvia a mode fosc
+    - scheme: slate
+      primary: deep orange
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Canvia a mode clar
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.mark
+  - pymdownx.tilde
+  - pymdownx.keys
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+extra_css:
+  - css/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/oxyump
+
+nav:
+  - Inici: index.md
+  - Git:
+      - Què és Git: git/introduccio.md
+      - Instal·lació i configuració: git/instalacio.md
+      - Comandos bàsics: git/comandos.md
+      - Branques: git/branques.md
+  - GitHub:
+      - Repositoris remots: github/repositoris.md
+      - GitHub Pages: github/github-pages.md
+  - Referències: referencies.md
