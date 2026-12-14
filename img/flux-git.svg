@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" font-family="Segoe UI, Roboto, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#555"/>
+    </marker>
+  </defs>
+  <rect width="720" height="200" fill="#ffffff"/>
+  <g font-size="17" font-weight="600" text-anchor="middle" fill="#fff">
+    <rect x="20" y="50" width="170" height="80" rx="10" fill="#5c6bc0"/>
+    <text x="105" y="85">Directori de</text><text x="105" y="107">treball</text>
+    <rect x="275" y="50" width="170" height="80" rx="10" fill="#26a69a"/>
+    <text x="360" y="85">Àrea de</text><text x="360" y="107">preparació</text>
+    <rect x="530" y="50" width="170" height="80" rx="10" fill="#f4511e"/>
+    <text x="615" y="96">Repositori</text>
+  </g>
+  <g stroke="#555" stroke-width="2.5" marker-end="url(#a)">
+    <line x1="192" y1="90" x2="272" y2="90"/>
+    <line x1="447" y1="90" x2="527" y2="90"/>
+  </g>
+  <g font-family="Consolas, monospace" font-size="15" fill="#333" text-anchor="middle">
+    <text x="232" y="78">git add</text>
+    <text x="487" y="78">git commit</text>
+  </g>
+  <text x="360" y="175" font-size="14" fill="#666" text-anchor="middle">Flux bàsic de Git</text>
+</svg>
